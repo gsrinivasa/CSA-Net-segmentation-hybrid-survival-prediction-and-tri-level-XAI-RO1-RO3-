@@ -1,0 +1,14 @@
+torch>=2.1
+timm>=0.9
+nibabel
+numpy
+scipy
+pandas
+scikit-learn
+scikit-image
+xgboost>=2.0
+shap
+lime
+lifelines
+matplotlib
+tqdm
